@@ -9,6 +9,12 @@ DragonFruit Plugin for the CTB Encoder
 - Encoder path: raw raster mask layers from `dragonfruit-slicer-v3` (PNG path disabled).
 - Implementation stage: concrete CTB binary serialization enabled (real CTB magic/header, print/slicer tables, layer definitions, CTB RLE packets).
 
+## Tilting Vat timing
+
+In **Burn In Layers**, set **Burn-in Wait Before Cure (s)** to let the resin settle before exposure on the bottom layers. The default is 0 seconds. **Timing → Wait Before Cure (s)** applies from the first transition layer onward.
+
+For example, with six bottom layers, a 5-second burn-in wait and a 1-second normal wait, the CTB per-layer records specify 5 seconds for layers 1–6 and 1 second from layer 7. Firmware support for per-layer waits varies.
+
 ## Legal notice (interoperability)
 
 This plugin includes format-compatibility work for CTB-family resin files to enable interoperability between software ecosystems.
